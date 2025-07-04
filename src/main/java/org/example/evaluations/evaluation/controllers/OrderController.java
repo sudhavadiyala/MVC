@@ -11,19 +11,18 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("/order")
 public class OrderController {
 
     @Autowired
     private IOrderService orderService;
 
     //Please implement GET Apis with path `/order/{orderId}` and `/order` here
-    @GetMapping("/{orderId}")
+    @RequestMapping("/order/{orderId}")
     public Order getOrderById(@PathVariable Long orderId) {
         return orderService.getOrderById(orderId);
     }
 
-    @GetMapping("/")
+    @RequestMapping("/order")
     public List<Order> getAllOrders() {
         return orderService.getAllOrders();
     }
