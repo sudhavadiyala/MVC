@@ -1,11 +1,14 @@
 package org.example.evaluations.evaluation.repositories;
 
 import org.example.evaluations.evaluation.models.Order;
+import org.springframework.stereotype.Repository;
 
+import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+@Repository
 public class OrderRepository {
     private Map<Long, Order> orders;
 
@@ -17,13 +20,12 @@ public class OrderRepository {
         //Please add logic for getting Order corresponding to particular
         // orderId from HashMap where orderId is stored as key and Order is stored
         //value in HashMap
-
-        return null;
+        return orders.get(orderId);
     }
 
     public List<Order> findAll() {
         //Please add logic for getting Orders from HashMap
-        return  null;
+        return new ArrayList<>(orders.values());
     }
 
     //Please don't delete below function
