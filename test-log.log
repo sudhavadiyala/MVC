@@ -1,0 +1,96 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< org.example:Evaluations >-----------------------
+[INFO] Building Evaluations 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ Evaluations ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ Evaluations ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 8 source files with javac [debug parameters release 17] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ Evaluations ---
+[INFO] skip non existing resourceDirectory /config/workspace/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ Evaluations ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 3 source files with javac [debug parameters release 17] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ Evaluations ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.example.evaluations.controllers.OrderControllerMvcTests
+11:46:38.442 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [org.example.evaluations.controllers.OrderControllerMvcTests]: OrderControllerMvcTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:46:38.607 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration org.example.evaluations.EvaluationsApplication for test class org.example.evaluations.controllers.OrderControllerMvcTests
+11:46:38.675 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.2)
+
+2025-07-04T11:46:39.055Z  INFO 18860 --- [Evaluations] [           main] o.e.e.c.OrderControllerMvcTests          : Starting OrderControllerMvcTests using Java 17.0.12 with PID 18860 (started by root in /config/workspace)
+2025-07-04T11:46:39.066Z  INFO 18860 --- [Evaluations] [           main] o.e.e.c.OrderControllerMvcTests          : No active profile set, falling back to 1 default profile: "default"
+2025-07-04T11:46:41.693Z  INFO 18860 --- [Evaluations] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-07-04T11:46:41.695Z  INFO 18860 --- [Evaluations] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-07-04T11:46:41.708Z  INFO 18860 --- [Evaluations] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 4 ms
+2025-07-04T11:46:41.777Z  INFO 18860 --- [Evaluations] [           main] o.e.e.c.OrderControllerMvcTests          : Started OrderControllerMvcTests in 3.113 seconds (process running for 4.298)
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.913 s -- in org.example.evaluations.controllers.OrderControllerMvcTests
+[INFO] Running org.example.evaluations.repositories.OrderRepositoryTest
+2025-07-04T11:46:42.169Z  INFO 18860 --- [Evaluations] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.example.evaluations.repositories.OrderRepositoryTest]: OrderRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-07-04T11:46:42.187Z  INFO 18860 --- [Evaluations] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.example.evaluations.EvaluationsApplication for test class org.example.evaluations.repositories.OrderRepositoryTest
+2025-07-04T11:46:42.202Z  INFO 18860 --- [Evaluations] [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.2)
+
+2025-07-04T11:46:42.280Z  INFO 18860 --- [Evaluations] [           main] o.e.e.repositories.OrderRepositoryTest   : Starting OrderRepositoryTest using Java 17.0.12 with PID 18860 (started by root in /config/workspace)
+2025-07-04T11:46:42.280Z  INFO 18860 --- [Evaluations] [           main] o.e.e.repositories.OrderRepositoryTest   : No active profile set, falling back to 1 default profile: "default"
+2025-07-04T11:46:42.965Z  INFO 18860 --- [Evaluations] [           main] o.e.e.repositories.OrderRepositoryTest   : Started OrderRepositoryTest in 0.764 seconds (process running for 5.487)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.833 s -- in org.example.evaluations.repositories.OrderRepositoryTest
+[INFO] Running org.example.evaluations.services.OrderServiceTest
+2025-07-04T11:46:43.025Z  INFO 18860 --- [Evaluations] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.example.evaluations.services.OrderServiceTest]: OrderServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-07-04T11:46:43.039Z  INFO 18860 --- [Evaluations] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.example.evaluations.EvaluationsApplication for test class org.example.evaluations.services.OrderServiceTest
+2025-07-04T11:46:43.044Z  INFO 18860 --- [Evaluations] [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.2)
+
+2025-07-04T11:46:43.081Z  INFO 18860 --- [Evaluations] [           main] o.e.e.services.OrderServiceTest          : Starting OrderServiceTest using Java 17.0.12 with PID 18860 (started by root in /config/workspace)
+2025-07-04T11:46:43.089Z  INFO 18860 --- [Evaluations] [           main] o.e.e.services.OrderServiceTest          : No active profile set, falling back to 1 default profile: "default"
+2025-07-04T11:46:43.686Z  INFO 18860 --- [Evaluations] [           main] o.e.e.services.OrderServiceTest          : Started OrderServiceTest in 0.643 seconds (process running for 6.207)
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.738 s -- in org.example.evaluations.services.OrderServiceTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  10.589 s
+[INFO] Finished at: 2025-07-04T11:46:43Z
+[INFO] ------------------------------------------------------------------------
